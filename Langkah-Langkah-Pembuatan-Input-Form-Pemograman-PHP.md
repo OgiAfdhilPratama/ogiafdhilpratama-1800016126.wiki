@@ -17,10 +17,10 @@
 6.kemudian buka File Dibrowser Dan Jalankan di broswer, ketik: localhost/InputForm/Latihan1.html ( sesuai nama folder dan nama file html)
 <img width="960" alt="7" src="https://user-images.githubusercontent.com/62319376/84558935-c6ae5180-ad60-11ea-9466-e7062a1d06b4.png">.
 
-7.kemudian isikan NIM, Nama, Jenis Kelamin, dan Program Studi klik kirim seperti gambar dibawah ini
+7.kemudian isikan NIM, Nama, Jenis Kelamin, dan Program Studi lalu klik kirim seperti gambar dibawah ini
 <img width="960" alt="8" src="https://user-images.githubusercontent.com/62319376/84558936-c746e800-ad60-11ea-9659-7909c8e44aa6.png">.
 
-8.lalu inilah hasil output pada Latihan 1 dan bisa di click back
+8.lalu inilah hasil output pada Latihan 1  (OutputLatihan1.php) dan bisa di click back
 <img width="960" alt="9" src="https://user-images.githubusercontent.com/62319376/84558937-c910ab80-ad60-11ea-8436-a1eaae5caf8c.png">.
 
 9.selanjutnya kita akan membuat kodingan Latihan 2. sama seperti cara diatas(Latihan1). berikut kodingan untuk Latihan2.html
@@ -40,5 +40,5 @@
 13.kemudian isikan NIM, Nama, Jenis Kelamin, Alamat, Program Studi seperti, dan Bahasa Pemrograman Yang Disukai dan klik kirim seperti gambar dibawah ini
 <img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/84559588-0af02080-ad66-11ea-8e3b-29fbcca80abb.png">.
 
-14.lalu inilah hasil output pada Latihan 2 dan bisa di click back
+14.lalu inilah hasil output pada Latihan 2 (OutputLatihan2.php) dan bisa di click back
 <img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/84559589-0d527a80-ad66-11ea-8875-876b3e94dcbc.png">.
