@@ -1,4 +1,4 @@
-1.untuk membuat input form jangan lupa kita aktifkan xamppnya terlebih dahulu. dan start kan Apache dan MySQL
+1.untuk membuat input form pemograman PHP, jangan lupa kita aktifkan xamppnya terlebih dahulu. dan start kan Apache dan MySQL
 <img width="960" alt="0" src="https://user-images.githubusercontent.com/62319376/84558739-2d327000-ad5f-11ea-80a0-de04bc409601.png">.
 
 2.kemudian untuk membuat kodingannya saya menggunakan Visual Studio Code dan bisa juga Sublime Text
@@ -14,7 +14,7 @@
 5.selanjutnya kita pindahkan file tersebut(Latihan1.html, OutputLatihan1.php )  di folder XAMPP - htdocs - nama folder ( InputForm) seperti dibawah
 <img width="960" alt="6" src="https://user-images.githubusercontent.com/62319376/84558934-c44bf780-ad60-11ea-90a4-8691ea97bcf6.png">.
 
-6.kemudian buka File Dibrowser Dan Jalankan di broswer, ketik: localhost/InputForm/latihan1.html ( sesuai nama folder dan nama file html)
+6.kemudian buka File Dibrowser Dan Jalankan di broswer, ketik: localhost/InputForm/Latihan1.html ( sesuai nama folder dan nama file html)
 <img width="960" alt="7" src="https://user-images.githubusercontent.com/62319376/84558935-c6ae5180-ad60-11ea-9466-e7062a1d06b4.png">.
 
 7.kemudian isikan NIM, Nama, Jenis Kelamin, dan Program Studi klik kirim seperti gambar dibawah ini
@@ -34,11 +34,11 @@
 11.selanjutnya kita pindahkan file tersebut(Latihan2.html, OutputLatihan2.php )  di folder XAMPP - htdocs - nama folder ( InputForm) seperti dibawah ini
 <img width="960" alt="15" src="https://user-images.githubusercontent.com/62319376/84559072-15102000-ad62-11ea-96ec-e9a6127cf7b1.png">.
 
-12.kemudian buka File Dibrowser Dan Jalankan di broswer, ketik: localhost/InputForm/latihan2.html ( sesuai nama folder dan nama file html)
-<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/84559074-16d9e380-ad62-11ea-9282-ab3098d8aa40.png">
+12.kemudian buka File Dibrowser Dan Jalankan di broswer, ketik: localhost/InputForm/Latihan2.html ( sesuai nama folder dan nama file html)
+<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/84559583-01ff4f00-ad66-11ea-9cfd-72f7d536492c.png">.
 
 13.kemudian isikan NIM, Nama, Jenis Kelamin, Alamat, Program Studi seperti, dan Bahasa Pemrograman Yang Disukai dan klik kirim seperti gambar dibawah ini
-<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/84559077-180b1080-ad62-11ea-8ccd-44e76756f90b.png">
+<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/84559588-0af02080-ad66-11ea-8e3b-29fbcca80abb.png">.
 
 14.lalu inilah hasil output pada Latihan 2 dan bisa di click back
-<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/84559079-19d4d400-ad62-11ea-940a-8782d39ff878.png">
+<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/84559589-0d527a80-ad66-11ea-8875-876b3e94dcbc.png">.
