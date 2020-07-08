@@ -36,5 +36,29 @@
 11.kemudian buat Controlers dengan cara file baru dengan nama User.php dan kode sementara seperti dibawah ini.
 <img width="960" alt="26" src="https://user-images.githubusercontent.com/62319376/86898807-5b735780-c133-11ea-82cf-5e2177fdf43a.png">.
 
-12
+12.kemudian kita check dibrowser untuk melihat halaman usernya. dengan cara bukan browser ketik localhost:8080/user
+<img width="960" alt="27" src="https://user-images.githubusercontent.com/62319376/86900343-6f1fbd80-c135-11ea-91ab-a8520588254b.png">.
+
+13 kemudian tambahkan code pada User.php di folder controllers
+<img width="960" alt="28" src="https://user-images.githubusercontent.com/62319376/86900357-721aae00-c135-11ea-9434-6586f3b51faf.png">.
+
+14. selanjutnya kita membuat data login agar bisa login dari halaman yang kita buat tadi. caranya buka phpyAdmin lalu pilih database praktikum kemudian isikan user_id, user_nama, user_email, dan user_pass. seperti gambar dibawah ini . secara singkat untuk user_email yang saya buat OgiAfdhil@gmail.com dan user_pass nya 1234. agar bisa login
+<img width="960" alt="29" src="https://user-images.githubusercontent.com/62319376/86900366-75159e80-c135-11ea-9828-a5d172b85366.png">.
+
+15. tampilan untuk database yang sudah diisi
+<img width="960" alt="30" src="https://user-images.githubusercontent.com/62319376/86900372-76df6200-c135-11ea-8180-646d2880ae3e.png">.
+
+16.lalu buka browser ketik localhost:8080/login dan coba langsung klik login tanpa mengisi email dan password maka akan muncul "Anda belum login silahkan login terlebih dahulu"
+<img width="960" alt="31" src="https://user-images.githubusercontent.com/62319376/86900377-78108f00-c135-11ea-8a36-8e233663c981.png">.
+
+17.kemudian masukan email dan passward yang salah yang tidak sesuai dengan phpMyAdmin maka tidak akan bisa login
+<img width="960" alt="32" src="https://user-images.githubusercontent.com/62319376/86900381-7941bc00-c135-11ea-9475-a20fab861a7f.png">
+<img width="960" alt="33" src="https://user-images.githubusercontent.com/62319376/86900397-7d6dd980-c135-11ea-93ce-afea6f0612ae.png">.
+
+18.selanjutnya masukan email dan password yang sesuai yang sudah kita buat di phpMyAdmin dengan email:OgiAfdhil@gmail.com dan passwordnya 1234
+<img width="960" alt="34" src="https://user-images.githubusercontent.com/62319376/86900401-7e9f0680-c135-11ea-949b-0a6142f95206.png">.
+
+19.ini lah tampilan user saat berhasil login
+<img width="960" alt="35" src="https://user-images.githubusercontent.com/62319376/86900405-7f379d00-c135-11ea-8909-b49bf04aa8ee.png">
+
 
