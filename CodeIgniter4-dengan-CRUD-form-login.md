@@ -30,7 +30,18 @@
 
 8. selanjutnya membuat view pada edit dengan nama user_view_edit.php
 <img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/87802249-165dcc80-c87b-11ea-9c3c-d5806ad941f3.png">
-<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/87802265-1b228080-c87b-11ea-9788-8367b01b9a14.png">
+<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/87802265-1b228080-c87b-11ea-9788-8367b01b9a14.png">.
+
+9. lalu kita membuat models dengan nama M_user.php
+<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/87802511-8c623380-c87b-11ea-815b-e039219adcd8.png">
+<img width="960" alt="19" src="https://user-images.githubusercontent.com/62319376/87802521-8f5d2400-c87b-11ea-95e1-c9497eb8012b.png">.
+
+10. kemudian kita membuat controllers pada user dengan nama user.php
+
+<img width="960" alt="20" src="https://user-images.githubusercontent.com/62319376/87802768-dd722780-c87b-11ea-8195-b2f14effb4aa.png">
+<img width="960" alt="21" src="https://user-images.githubusercontent.com/62319376/87802774-e06d1800-c87b-11ea-9588-6f4bc2125fb8.png">
+<img width="960" alt="22" src="https://user-images.githubusercontent.com/62319376/87802779-e19e4500-c87b-11ea-9c9e-cb38d09e32b5.png">
+
 
 
 
