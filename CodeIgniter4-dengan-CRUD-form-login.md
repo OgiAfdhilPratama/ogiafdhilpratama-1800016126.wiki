@@ -42,6 +42,35 @@
 <img width="960" alt="21" src="https://user-images.githubusercontent.com/62319376/87802774-e06d1800-c87b-11ea-9588-6f4bc2125fb8.png">
 <img width="960" alt="22" src="https://user-images.githubusercontent.com/62319376/87802779-e19e4500-c87b-11ea-9c9e-cb38d09e32b5.png">
 
+11. maka tampilan awal login witch CRUD seperti dibawah ini
+<img width="960" alt="23" src="https://user-images.githubusercontent.com/62319376/87803474-b49e6200-c87c-11ea-855b-b558f808aff9.png">.
+
+12.Kemudian Masukan Email Dan Password Sesuai Pada Database yang dibuat tadi (email:ogi@gmail.com pass:12345) Lalu Login
+<img width="960" alt="24" src="https://user-images.githubusercontent.com/62319376/87803485-ba944300-c87c-11ea-8878-c7285231e7e3.png">.
+
+13.Tampilan Pada Halaman User Ketika Sudah Login Disini Kita Bisa Melakukan CRUD
+<img width="960" alt="25" src="https://user-images.githubusercontent.com/62319376/87803970-6c337400-c87d-11ea-99ee-4623d688f41f.png">.
+
+14. Kita Klik Menambahkan Data Tampilan Akan Seperti Ini
+<img width="960" alt="26" src="https://user-images.githubusercontent.com/62319376/87803981-6f2e6480-c87d-11ea-89ff-104d4e1908a8.png">.
+
+15.Sebagai Contoh Kita Tulis Namanya Universitas Ahmad Dahlan Dan Emailnya AhmadDahlan@gmail.com Lalu Klik Simpan Data
+<img width="960" alt="27" src="https://user-images.githubusercontent.com/62319376/87803990-70f82800-c87d-11ea-81d6-0c9ec14528f5.png">.
+
+16.Data Yang Kita Simpan Tadi Akan Masuk Ke Table Dan Tampilan Seperti Ini
+<img width="960" alt="28" src="https://user-images.githubusercontent.com/62319376/87804004-735a8200-c87d-11ea-8ba9-0c37bc88c2bf.png">.
+
+17. Lalu Kita Coba Edit(Update) Data Yang Sudah Kita Tambahkan Tadi Tampilan Seperti Ini
+<img width="960" alt="29" src="https://user-images.githubusercontent.com/62319376/87804633-57a3ab80-c87e-11ea-98c2-d90eabd33516.png">.
+
+18. Kita Ubah Menjadi Namanya EditDataMahasiswa Dan Emailnya mahasiswa@gmail.com dan pass 9999. Kemudian Kita Klik Simpan Data
+<img width="960" alt="30" src="https://user-images.githubusercontent.com/62319376/87804646-5c685f80-c87e-11ea-8a4c-52899ecab481.png">.
+
+19. Tampilan Akan Berubah Seperti Ini Setelah Kita Edit Data (Update)
+<img width="960" alt="31" src="https://user-images.githubusercontent.com/62319376/87804655-612d1380-c87e-11ea-8f2e-a5c9b8d1869c.png">
+
+
+
 
 
 
