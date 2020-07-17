@@ -67,7 +67,23 @@
 <img width="960" alt="30" src="https://user-images.githubusercontent.com/62319376/87804646-5c685f80-c87e-11ea-8a4c-52899ecab481.png">.
 
 19. Tampilan Akan Berubah Seperti Ini Setelah Kita Edit Data (Update)
-<img width="960" alt="31" src="https://user-images.githubusercontent.com/62319376/87804655-612d1380-c87e-11ea-8f2e-a5c9b8d1869c.png">
+<img width="960" alt="31" src="https://user-images.githubusercontent.com/62319376/87804655-612d1380-c87e-11ea-8f2e-a5c9b8d1869c.png">.
+
+20.Kita Coba Untuk Delete Data Dan Akan Muncul Alert Seperti Ini " Apakah Anda Yakin Untuk Menghapus Data" ?
+<img width="960" alt="32" src="https://user-images.githubusercontent.com/62319376/87804989-da2c6b00-c87e-11ea-9845-556f9bda4e69.png">
+
+21.Setelah Kita Klik OK Tampilan Berubah Seperti Ini Data Yang Sudah Di Delete Akan Terhapus
+<img width="960" alt="33" src="https://user-images.githubusercontent.com/62319376/87804999-ddbff200-c87e-11ea-9c41-633945e712ce.png">
+
+22. pada bagian ini , ini adalah profile kita saat masuk saat login,profile yang saya gunakan adalah ogi afdhil
+<img width="960" alt="34" src="https://user-images.githubusercontent.com/62319376/87805227-342d3080-c87f-11ea-8e31-fd4fafc14a97.png">.
+
+23.bagian ini adalah untul logout dari profile 
+<img width="960" alt="35" src="https://user-images.githubusercontent.com/62319376/87805230-368f8a80-c87f-11ea-9e05-eabd817579b2.png">.
+
+24.jika klik logout makan kembali ke menu login
+<img width="960" alt="36" src="https://user-images.githubusercontent.com/62319376/87805279-45763d00-c87f-11ea-8cd9-f006a1c6e044.png">
+
 
 
 
